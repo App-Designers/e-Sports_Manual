@@ -1,4 +1,4 @@
-import{_ as e,a as t,c as n,d as r,f as i,g as a,h as o,i as s,l as c,m as l,n as u,o as d,p as f,r as p,s as m,u as h}from"./index-xflbJlYv.js";import{a as g,i as _,n as v,o as y,r as b,s as x,t as S}from"./gasConfig-CjpnZ8Dm.js";var C=e=>e.replace(/&/g,`&amp;`).replace(/</g,`&lt;`).replace(/>/g,`&gt;`).replace(/"/g,`&quot;`),w=e=>`
+import{_ as e,a as t,c as n,d as r,f as i,g as a,h as o,i as s,l as c,m as l,n as u,o as d,p as f,r as p,s as m,u as h}from"./index-BzvOesko.js";import{a as g,i as _,n as v,o as y,r as b,s as x,t as S}from"./gasConfig-CjpnZ8Dm.js";var C=e=>e.replace(/&/g,`&amp;`).replace(/</g,`&lt;`).replace(/>/g,`&gt;`).replace(/"/g,`&quot;`),w=e=>`
         <h3>${C(e.title)}</h3>
         <p>${C(e.intro)}</p>
         <div class="grid-2">
@@ -24,7 +24,7 @@ import{_ as e,a as t,c as n,d as r,f as i,g as a,h as o,i as s,l as c,m as l,n a
         <h4>${C(e.category)}</h4>
         <div class="rule-grid">
           <div>
-            <div class="label-ng">禁止事項（NG例）</div>
+            <div class="label-ng">禁止事項</div>
             <p>${C(e.ngExamples)}</p>
           </div>
           <div>
@@ -337,7 +337,7 @@ import{_ as e,a as t,c as n,d as r,f as i,g as a,h as o,i as s,l as c,m as l,n a
     <div class="hero-inner">
       <div class="hero-meta">部員・新入生・顧問教員 共通ハンドブック · 自主運営＆引き継ぎ対応</div>
       <h1>高校eスポーツ部<br />活動・運営マニュアル</h1>
-      <p>入部準備からコンプライアンス規範、全国大会に向けた目標設計、顧問の先生や部長が交代しても各校でスムーズに運用・引き継ぎできる標準ガイドです。</p>
+      <p>入部準備からコンプライアンス、全国大会に向けた目標設計、顧問の先生や部長が交代しても各校でスムーズに運用・引き継ぎできる標準マニュアルです。</p>
     </div>
   </div>
 
@@ -357,19 +357,19 @@ import{_ as e,a as t,c as n,d as r,f as i,g as a,h as o,i as s,l as c,m as l,n a
     <main>
       <div class="discord-banner">
         <div style="max-width:620px;">
-          <div class="chapter-kicker">まずはここから · 連絡・活動ツールの準備</div>
+          <div class="chapter-kicker">連絡・活動ツールの準備</div>
           <h2 style="margin:0 0 8px;font-size:18px;border:none;padding:0;">Discord（ディスコード）公式ダウンロード</h2>
           <p style="margin:0;">部内の連絡、出欠報告、作戦会議には「Discord」を使用します。お使いの端末に合わせて公式ページ・各ストアから入手してください。</p>
         </div>
         <div class="no-print" style="flex-shrink:0;">
           <a id="discord-auto-dl" class="discord-btn primary" href="https://discord.com/download" target="_blank" rel="noopener noreferrer">この端末用にダウンロード</a>
-          <div id="discord-auto-label" class="muted" style="margin-top:6px;text-align:center;">自動判定：PC版（公式ダウンロードページ）</div>
+          <div id="discord-auto-label" class="muted" style="margin-top:6px;text-align:center;">端末判定：PC版（公式ダウンロードページ）</div>
         </div>
       </div>
 
       <section id="chapter-1" class="chapter" data-audiences="member,advisor">
         <div class="chapter-kicker">第1章 · 理念と価値</div>
-        <h2>eスポーツとは？（部の理念と価値）</h2>
+        <h2>理念と価値</h2>
         <p>eスポーツ（エレクトロニック・スポーツ）は、単なる「暇つぶしの遊び」ではありません。明確なルールと礼儀（スポーツマンシップ）のもとで勝敗を競い、仲間とリアルで顔を合わせて作戦を練り、高め合う立派な部活動です。私たちが最も大切にしているのは、画面の向こうのスコアだけでなく<strong>「部室に集まり、声を掛け合い、礼儀と協調性を持って活動する姿」</strong>そのものです。</p>
         <h3>eスポーツ部で得られる3つの力</h3>
         <div class="grid-3">
@@ -399,7 +399,7 @@ import{_ as e,a as t,c as n,d as r,f as i,g as a,h as o,i as s,l as c,m as l,n a
       <section id="chapter-2" class="chapter" data-audiences="member,onboarding">
         <div class="chapter-kicker">第2章 · 入部準備と機材</div>
         <h2>入部準備と環境構築</h2>
-        <h3>入部時に予め用意すべき必須アイテム（3点）</h3>
+        <h3>入部時の必須項目（3点）</h3>
         <div class="grid-3">
           <div class="subcard"><h4>スマートフォン</h4><p>Discord連絡、大会エントリー時の2段階認証（SMS/認証アプリ）に必須です。</p></div>
           <div class="subcard"><h4>個人用メールアドレス</h4><p>フリーメール（Gmail等）を推奨。学校の共有アドレスや保護者のアドレスではなく、卒業後も使える個人アドレスを用意します。</p></div>
@@ -407,14 +407,14 @@ import{_ as e,a as t,c as n,d as r,f as i,g as a,h as o,i as s,l as c,m as l,n a
         </div>
         <h3>マイデバイス（ステップアップ用）の選び方</h3>
         <p>部室のPCに事務用マウス・キーボードが備え付けられている場合、入部直後は購入不要です。競技性を高めたくなったら、持ち運びやすい有線ゲーミングマウス、大型マウスパッド、定位感の良い有線ヘッドセット（またはイヤホン）、コンパクトなキーボードを順に検討しましょう。</p>
-        <h3>共有PCを複数部員で使う交代制運用モデル</h3>
+        <h3>共有PCの交代制運用</h3>
         <div class="grid-2">${O}</div>
         ${w(p)}
       </section>
 
       <section id="chapter-3" class="chapter" data-audiences="member,onboarding,advisor">
         <div class="chapter-kicker">第3章 · コンプライアンス</div>
-        <h2>【最重要】コンプライアンスとネットリテラシー</h2>
+        <h2>コンプライアンスとネットリテラシー</h2>
         <p>不適切なゲームIDやSNSでの軽率な発言は、個人の失敗では終わりません。<strong>「チーム全体の大会出場停止・失格」「学校全体の信用失墜」</strong>に直結するため、技術練習よりも優先して全員が徹底遵守します。</p>
         ${k}
         ${w(l)}
@@ -422,7 +422,7 @@ import{_ as e,a as t,c as n,d as r,f as i,g as a,h as o,i as s,l as c,m as l,n a
 
       <section id="chapter-4" class="chapter" data-audiences="member,onboarding">
         <div class="chapter-kicker">第4章 · 新入部員ステップ</div>
-        <h2>入部後最初に行うべきステップ</h2>
+        <h2>新入部員ステップ</h2>
         <div class="grid-3">
           <div class="subcard"><h4>Step 1：オリエンテーション</h4><p>自己紹介や簡単なアイスブレイクを通じて、学年を超えたつながりを作ります。部室PCの起動・片付け手順もここで確認します。</p></div>
           <div class="subcard"><h4>Step 2：活動名の決定</h4><p>本名を使わず、ネット上で安全かつ公式配信の実況に読み上げられても恥ずかしくない健全なプレイヤーネームを決めます。</p></div>
@@ -449,18 +449,18 @@ import{_ as e,a as t,c as n,d as r,f as i,g as a,h as o,i as s,l as c,m as l,n a
 
       <section id="chapter-6" class="chapter" data-audiences="member">
         <div class="chapter-kicker">第6章 · 目標設定とマンダラ</div>
-        <h2>目標設定のフレームワーク</h2>
+        <h2>目標設定</h2>
         <p>「なんとなく毎日ゲームをする」状態を卒業するため、<strong>大目標（全国大会予選 初戦突破等） ＞ 小目標（チーム連携・基礎習得） ＞ 個人目標（ランク・日次課題）</strong>の3段階で目標を言語化します。</p>
 
         <div class="m-shell" id="mandala-app">
           <div class="no-print" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;border-bottom:1px solid #e2e8f0;padding-bottom:12px;">
             <div class="m-tabs">
-              <button type="button" class="m-tab active" id="tab-btn-editor">自分のシートを作成・編集</button>
-              <button type="button" class="m-tab" id="tab-btn-board">部内みんなの目標・進捗一覧（<span id="board-count">3</span>）</button>
+              <button type="button" class="m-tab active" id="tab-btn-editor">シート作成・編集</button>
+              <button type="button" class="m-tab" id="tab-btn-board">部員の目標・進捗一覧（<span id="board-count">3</span>）</button>
             </div>
             <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
-              <span class="muted" id="cloud-status-badge">ローカル・JSONモード（クラウド未設定）</span>
-              <button type="button" class="btn-secondary" id="btn-open-gas-guide">GAS連携設定・コード.gs</button>
+              <span class="muted" id="cloud-status-badge">この端末・提出用ファイル（共有保存未設定）</span>
+              <button type="button" class="btn-secondary" id="btn-open-gas-guide">顧問向け：共有保存の設定</button>
             </div>
           </div>
 
@@ -476,7 +476,7 @@ import{_ as e,a as t,c as n,d as r,f as i,g as a,h as o,i as s,l as c,m as l,n a
             <div class="panel-card">
               <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;">
                 <h4 style="margin:0;font-size:14px;">1. 基本情報の入力（共通）</h4>
-                <span class="muted">ローカル保存・クラウド保存どちらでも共通で使われます</span>
+                <span class="muted">この端末への保存・共有保存のどちらでも共通で使われます</span>
               </div>
               <div class="m-meta-grid" style="border:none;padding:10px 0 0;margin-top:0;">
                 <div>
@@ -498,26 +498,26 @@ import{_ as e,a as t,c as n,d as r,f as i,g as a,h as o,i as s,l as c,m as l,n a
             <div class="panel-card no-print">
               <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;">
                 <h4 style="margin:0;font-size:14px;">2. 保存・書き出し方法を選択</h4>
-                <span class="muted">用途に合わせて「ローカル」か「クラウド」を切り替えます</span>
+                <span class="muted">用途に合わせて「この端末」か「共有保存」を切り替えます</span>
               </div>
               <div class="mode-switch" role="tablist" aria-label="保存方法の切り替え">
                 <button type="button" class="mode-btn active-local" id="btn-save-mode-local">
-                  <strong>ローカル保存</strong>
-                  <span>端末内の一覧に保存・JSONファイル書き出し</span>
+                  <strong>この端末に保存</strong>
+                  <span>この端末の一覧に保存・提出用ファイル書き出し</span>
                 </button>
                 <button type="button" class="mode-btn" id="btn-save-mode-cloud">
-                  <strong>クラウド保存</strong>
+                  <strong>部で共有して保存</strong>
                   <span>編集キー・パスコードを入力して部内共有シートへ送信</span>
                 </button>
               </div>
 
               <!-- Local Save Subpanel -->
               <div class="mode-subpanel local" id="save-panel-local">
-                <p class="muted" style="margin:0 0 10px;">この端末の「ローカル一覧」に保存したり、提出・バックアップ用のJSONファイルを書き出します。</p>
+                <p class="muted" style="margin:0 0 10px;">この端末の一覧に保存したり、提出・保管用のファイルを書き出します。</p>
                 <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;">
-                  <button type="button" class="btn-emerald" id="btn-push-board">ローカル一覧へ保存</button>
-                  <button type="button" class="btn-dark" id="btn-export-json">JSON形式で書き出す</button>
-                  <button type="button" class="btn-secondary" id="btn-import-json">JSONを読み込んで編集</button>
+                  <button type="button" class="btn-emerald" id="btn-push-board">この端末の一覧へ保存</button>
+                  <button type="button" class="btn-dark" id="btn-export-json">提出用ファイルに保存</button>
+                  <button type="button" class="btn-secondary" id="btn-import-json">提出用ファイルを開く</button>
                   <input type="file" id="input-import-json" accept=".json,application/json" style="display:none;" />
                 </div>
               </div>
@@ -547,7 +547,7 @@ import{_ as e,a as t,c as n,d as r,f as i,g as a,h as o,i as s,l as c,m as l,n a
                 </div>
                 <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin-top:12px;">
                   <span class="muted">同じ活動名で更新する場合は、初回登録時と同じ4桁編集キーが必要です。</span>
-                  <button type="button" class="btn-sync" id="btn-cloud-save">クラウドに保存する</button>
+                  <button type="button" class="btn-sync" id="btn-cloud-save">共有保存する</button>
                 </div>
               </div>
             </div>
@@ -555,7 +555,7 @@ import{_ as e,a as t,c as n,d as r,f as i,g as a,h as o,i as s,l as c,m as l,n a
             <!-- 3. Progress & Print / Presets -->
             <div class="m-progress-box">
               <div style="display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px;">
-                <div><span class="muted" style="font-weight:700;">現在の達成率：</span><strong class="mono" style="color:#059669;font-size:16px;" id="m-progress-text">0/8 達成 - 0%</strong></div>
+                <div><span class="muted" style="font-weight:700;">現在の達成率：</span><strong class="mono" style="color:#059669;font-size:16px;" id="m-progress-text">0/8 達成（0%）</strong></div>
                 <span class="muted">周囲8マスの「達成」ボタンを押すと進捗バーが更新されます</span>
               </div>
               <div class="m-bar-bg"><div class="m-bar-fill" id="m-progress-bar" style="width:0%;"></div></div>
@@ -593,15 +593,15 @@ import{_ as e,a as t,c as n,d as r,f as i,g as a,h as o,i as s,l as c,m as l,n a
             <div class="panel-card no-print">
               <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;">
                 <h4 style="margin:0;font-size:14px;">一覧の表示元を選択</h4>
-                <span class="muted">「ローカル一覧」と「クラウド一覧」を切り替えて確認できます</span>
+                <span class="muted">「この端末の一覧」と「共有保存一覧」を切り替えて確認できます</span>
               </div>
               <div class="mode-switch" role="tablist" aria-label="一覧の表示元切り替え">
                 <button type="button" class="mode-btn active-local" id="btn-board-mode-local">
-                  <strong>ローカル一覧（<span id="board-local-count">3</span>）</strong>
-                  <span>JSONファイルのインポート・この端末に保存したシート</span>
+                  <strong>この端末の一覧（<span id="board-local-count">3</span>）</strong>
+                  <span>提出用ファイルの取り込み・この端末に保存したシート</span>
                 </button>
                 <button type="button" class="mode-btn" id="btn-board-mode-cloud">
-                  <strong>クラウド一覧（<span id="board-cloud-count">0</span>）</strong>
+                  <strong>共有保存一覧（<span id="board-cloud-count">0</span>）</strong>
                   <span>パスコードを入力して部内スプレッドシートと同期</span>
                 </button>
               </div>
@@ -610,11 +610,11 @@ import{_ as e,a as t,c as n,d as r,f as i,g as a,h as o,i as s,l as c,m as l,n a
               <div class="mode-subpanel local" id="board-panel-local">
                 <div class="dropzone" id="board-dropzone" style="margin-top:0;border-color:#cbd5e1;">
                   <div style="max-width:540px;">
-                    <h4 style="margin:0 0 4px;">JSONファイルのインポート（複数一括・ドラッグ＆ドロップ対応）</h4>
-                    <p class="muted" style="margin:0;">部員から集めたJSONファイルを読み込むと、ローカル一覧に追加されます。</p>
+                    <h4 style="margin:0 0 4px;">提出用ファイルの取り込み（複数一括対応）</h4>
+                    <p class="muted" style="margin:0;">部員から集めた提出用ファイルを読み込むと、この端末の一覧に追加されます。</p>
                   </div>
                   <div style="display:flex;gap:8px;flex-wrap:wrap;">
-                    <button type="button" class="btn-primary" id="btn-batch-import">JSONファイルをインポート</button>
+                    <button type="button" class="btn-primary" id="btn-batch-import">提出用ファイルを取り込む</button>
                     <input type="file" id="input-batch-import" multiple accept=".json,application/json" style="display:none;" />
                     <button type="button" class="btn-secondary" id="btn-sample-toggle">サンプルをクリア</button>
                   </div>
@@ -626,7 +626,7 @@ import{_ as e,a as t,c as n,d as r,f as i,g as a,h as o,i as s,l as c,m as l,n a
                 <div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px;">
                   <div style="max-width:460px;">
                     <div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:4px;">
-                      <h4 style="margin:0;color:#065f46;">クラウド同期（自校スプレッドシート限定）</h4>
+                      <h4 style="margin:0;color:#065f46;">部で共有した一覧（自校専用）</h4>
                       <span id="board-school-badge" style="display:none;font-size:11px;font-weight:700;color:#065f46;background:#d1fae5;border:1px solid #a7f3d0;border-radius:4px;padding:2px 6px;"></span>
                     </div>
                     <p class="muted" id="cloud-board-desc" style="margin:0;">自校専用のパスコードを入力して「同期を更新」を押すと、自校のシートのみを取得できます。</p>
@@ -668,10 +668,10 @@ import{_ as e,a as t,c as n,d as r,f as i,g as a,h as o,i as s,l as c,m as l,n a
 
       <section id="chapter-7" class="chapter" data-audiences="onboarding,advisor">
         <div class="chapter-kicker">第7章 · Discordガイド</div>
-        <h2>Discord（ディスコード）完全操作ガイド</h2>
+        <h2>Discordガイド</h2>
         <p>Discordは部活動の<strong>「職員室兼・部室連絡ノート」</strong>です。出欠連絡、大会情報共有、作戦会議（VC）、画面共有でのリプレイ反省会をすべてここで行います。</p>
         <div class="subcard">
-          <h4>最重要：「ユーザー名」と「サーバーニックネーム」の違い</h4>
+          <h4>「ユーザー名」と「サーバーニックネーム」の違い</h4>
           <p><strong>ユーザー名（アカウント名）：</strong>Discord全体で使う固有ID。外部コミュニティと共通のため、部のサーバーだけでは誰かわかりません。<br/>
           <strong>サーバーニックネーム：</strong>部のサーバー内だけに表示される名前。必ず<strong>「学年_活動名（例：1年_タロウ）」</strong>に変更してください（サーバー名をクリック ＞「サーバープロフィールを編集」から設定）。</p>
         </div>
@@ -680,7 +680,7 @@ import{_ as e,a as t,c as n,d as r,f as i,g as a,h as o,i as s,l as c,m as l,n a
 
       <section id="chapter-8" class="chapter" data-audiences="member">
         <div class="chapter-kicker">第8章 · 自主練習の4ステップ</div>
-        <h2>自主練習とレベルアップの4ステップ</h2>
+        <h2>自主練習の4歩</h2>
         <p>部員同士の試行錯誤と教え合いで強くなり続けるための普遍的な4段階サイクルです。</p>
         <div class="grid-2">${M}</div>
         <h3>4ステップを組み合わせた週間練習メニュー例（週3回・1日2時間）</h3>
@@ -691,7 +691,7 @@ import{_ as e,a as t,c as n,d as r,f as i,g as a,h as o,i as s,l as c,m as l,n a
 
       <section id="chapter-9" class="chapter" data-audiences="advisor">
         <div class="chapter-kicker">第9章 · 引き継ぎ確認表</div>
-        <h2>顧問・部長向け 引き継ぎチェックリスト</h2>
+        <h2>引き継ぎ確認表</h2>
         <p>顧問の先生の異動や部員の世代交代があっても部の資産とルールを確実に引き継ぐための管理表です。各校の実情に合わせて項目の追加・編集・削除ができます。</p>
         <div class="check-toolbar">
           <div>完了率：<strong id="check-progress" class="mono">0%</strong></div>
@@ -702,7 +702,7 @@ import{_ as e,a as t,c as n,d as r,f as i,g as a,h as o,i as s,l as c,m as l,n a
           </div>
         </div>
         <div id="add-check-form" class="add-form no-print">
-          <input class="field" id="new-cat" placeholder="カテゴリ（例：PC・機材メンテナンス）" value="学校独自の確認項目" />
+          <input class="field" id="new-cat" placeholder="分類（例：PC・機材メンテナンス）" value="学校独自の確認項目" />
           <input class="field" id="new-label" placeholder="確認項目名（必須）" />
           <input class="field" id="new-owner" placeholder="担当（例：部長・顧問）" />
           <textarea class="field" id="new-detail" rows="2" placeholder="補足説明・確認手順"></textarea>
@@ -750,13 +750,13 @@ import{_ as e,a as t,c as n,d as r,f as i,g as a,h as o,i as s,l as c,m as l,n a
       if (discordAutoEl) {
         if (/iPhone|iPad|iPod/i.test(ua)) {
           discordAutoEl.href = 'https://apps.apple.com/jp/app/discord-talk-chat-hang-out/id985746746';
-          if (discordAutoLabel) discordAutoLabel.textContent = '自動判定：iPhone / iPad（App Store）';
+          if (discordAutoLabel) discordAutoLabel.textContent = '端末判定：iPhone / iPad（App Store）';
         } else if (/Android/i.test(ua)) {
           discordAutoEl.href = 'https://play.google.com/store/apps/details?id=com.discord';
-          if (discordAutoLabel) discordAutoLabel.textContent = '自動判定：Android（Google Play）';
+          if (discordAutoLabel) discordAutoLabel.textContent = '端末判定：Android（Google Play）';
         } else {
           discordAutoEl.href = 'https://discord.com/download';
-          if (discordAutoLabel) discordAutoLabel.textContent = '自動判定：PC版（公式ダウンロードページ）';
+          if (discordAutoLabel) discordAutoLabel.textContent = '端末判定：PC版（公式ダウンロードページ）';
         }
       }
 
@@ -945,7 +945,7 @@ import{_ as e,a as t,c as n,d as r,f as i,g as a,h as o,i as s,l as c,m as l,n a
         if (cloudBoardDesc) {
           cloudBoardDesc.textContent = (getActiveGasUrl() || hasPerSchoolUrlMapping())
             ? '自校専用のパスコードを入力して「同期を更新」を押すと、自校のシートのみを取得できます。'
-            : 'GASのウェブアプリURLが未設定です。上部の「GAS連携設定・コード.gs」からURLを設定してください。';
+            : 'GASのウェブアプリURLが未設定です。上部の「顧問向け：共有保存の設定」からURLを設定してください。';
         }
         renderBoard();
       }
@@ -1096,14 +1096,14 @@ import{_ as e,a as t,c as n,d as r,f as i,g as a,h as o,i as s,l as c,m as l,n a
         var url = getActiveGasUrl();
         var configured = Boolean(url) || hasPerSchoolUrlMapping();
         if (cloudStatusBadge) {
-          cloudStatusBadge.textContent = configured ? 'クラウド同期：接続設定済み' : 'ローカル・JSONモード（クラウド未設定）';
+          cloudStatusBadge.textContent = configured ? '共有保存：接続設定済み' : 'この端末・提出用ファイル（共有保存未設定）';
         }
         if (cloudSaveUrlNote) {
-          cloudSaveUrlNote.textContent = configured ? '' : '※「GAS連携設定・コード.gs」からURLを設定すると保存できます';
+          cloudSaveUrlNote.textContent = configured ? '' : '※「顧問向け：共有保存の設定」からURLを設定すると保存できます';
           cloudSaveUrlNote.style.color = '#b45309';
         }
         if (cloudBoardDesc && !configured) {
-          cloudBoardDesc.textContent = 'GASのウェブアプリURLが未設定です。上部の「GAS連携設定・コード.gs」からURLを設定してください。';
+          cloudBoardDesc.textContent = 'GASのウェブアプリURLが未設定です。上部の「顧問向け：共有保存の設定」からURLを設定してください。';
         }
       }
 
@@ -1213,7 +1213,7 @@ import{_ as e,a as t,c as n,d as r,f as i,g as a,h as o,i as s,l as c,m as l,n a
               clearCloudSession(false);
               showToast('err', '入力されたパスコードに対応する接続先が見つかりません。自校専用のパスコードを確認してください。');
             } else {
-              showToast('err', 'GASのウェブアプリURLが未設定です。「GAS連携設定・コード.gs」からURLを設定してください。');
+              showToast('err', 'GASのウェブアプリURLが未設定です。「顧問向け：共有保存の設定」からURLを設定してください。');
             }
             return;
           }
@@ -1228,7 +1228,7 @@ import{_ as e,a as t,c as n,d as r,f as i,g as a,h as o,i as s,l as c,m as l,n a
             return;
           }
           btnCloudSave.disabled = true;
-          btnCloudSave.textContent = 'クラウド送信中...';
+          btnCloudSave.textContent = '共有保存中...';
           var st = getStats(mySheet.completedPillars);
           var payload = {
             id: mySheet.id,
@@ -1256,7 +1256,7 @@ import{_ as e,a as t,c as n,d as r,f as i,g as a,h as o,i as s,l as c,m as l,n a
               if (json && (json.code === 'PASSCODE_INVALID' || json.code === 'SPREADSHEET_NOT_CONFIGURED')) {
                 clearCloudSession(false);
               }
-              showToast('err', (json && json.error) || 'クラウド保存に失敗しました。');
+              showToast('err', (json && json.error) || '共有保存に失敗しました。');
               return;
             }
             if (verifiedPasscode && verifiedPasscode !== pass) {
@@ -1268,14 +1268,14 @@ import{_ as e,a as t,c as n,d as r,f as i,g as a,h as o,i as s,l as c,m as l,n a
               mySheet.updatedAt = String(json.updatedAt);
               saveMySheet();
             }
-            showToast('ok', json.message || ('「' + author + '」の目標をクラウドに保存しました。'));
+            showToast('ok', json.message || ('「' + author + '」の目標を部で共有して保存しました。'));
           })
           .catch(function() {
-            showToast('err', '通信エラーまたはオフラインのため送信できませんでした。JSON保存や印刷はそのまま利用できます。');
+            showToast('err', '通信エラーまたはオフラインのため送信できませんでした。提出用ファイルに保存や印刷はそのまま利用できます。');
           })
           .finally(function() {
             btnCloudSave.disabled = false;
-            btnCloudSave.textContent = 'クラウドに保存する';
+            btnCloudSave.textContent = '共有保存する';
           });
         });
       }
@@ -1283,7 +1283,7 @@ import{_ as e,a as t,c as n,d as r,f as i,g as a,h as o,i as s,l as c,m as l,n a
       function fetchCloudRoster(silent) {
         var pass = String(clubPasscode || '').trim();
         if (!pass) {
-          if (!silent) showToast('err', 'クラウドと同期するには「自校専用のパスコード」を入力してください。');
+          if (!silent) showToast('err', '共有保存するには「自校専用のパスコード」を入力してください。');
           return;
         }
         var url = resolveGasUrlForPasscode(pass);
@@ -1292,7 +1292,7 @@ import{_ as e,a as t,c as n,d as r,f as i,g as a,h as o,i as s,l as c,m as l,n a
             clearCloudSession(false);
             if (!silent) showToast('err', '入力されたパスコードに対応する接続先が見つかりません。自校専用のパスコードを確認してください。');
           } else if (!silent) {
-            showToast('err', 'GASのウェブアプリURLが未設定のため、クラウドと同期できません。');
+            showToast('err', 'GASのウェブアプリURLが未設定のため、共有保存できません。');
           }
           return;
         }
@@ -1309,7 +1309,7 @@ import{_ as e,a as t,c as n,d as r,f as i,g as a,h as o,i as s,l as c,m as l,n a
               if (json && (json.code === 'PASSCODE_INVALID' || json.code === 'SPREADSHEET_NOT_CONFIGURED')) {
                 clearCloudSession(false);
               }
-              showToast('err', (json && json.error) || 'クラウドデータの取得に失敗しました。');
+              showToast('err', (json && json.error) || '共有保存データの取得に失敗しました。');
               return;
             }
             var label = json.schoolLabel ? String(json.schoolLabel) : '';
@@ -1325,12 +1325,12 @@ import{_ as e,a as t,c as n,d as r,f as i,g as a,h as o,i as s,l as c,m as l,n a
             saveCloudRoster();
             renderBoard();
             if (cloudBoardDesc && json.syncedAt) {
-              cloudBoardDesc.textContent = (label ? '【' + label + '】と' : 'クラウド') + '同期済み（最終取得：' + json.syncedAt + '）';
+              cloudBoardDesc.textContent = (label ? '【' + label + '】と' : '共有保存') + 'と同期済み（最終取得：' + json.syncedAt + '）';
             }
-            if (!silent) showToast('ok', (label ? '【' + label + '】から' : 'クラウドから') + cloudRoster.length + '名分の最新データを取得しました。');
+            if (!silent) showToast('ok', (label ? '【' + label + '】から' : '共有保存から') + cloudRoster.length + '名分の最新データを取得しました。');
           })
           .catch(function() {
-            if (!silent) showToast('err', '通信エラーまたはオフラインのためクラウドデータを取得できませんでした。');
+            if (!silent) showToast('err', '通信エラーまたはオフラインのため共有保存データを取得できませんでした。');
           })
           .finally(function() {
             if (btnCloudReload) {
@@ -1352,7 +1352,7 @@ import{_ as e,a as t,c as n,d as r,f as i,g as a,h as o,i as s,l as c,m as l,n a
 
       function renderEditorProgress() {
         var st = getStats(mySheet.completedPillars);
-        if (elProgTxt) elProgTxt.textContent = st.completed + '/' + st.total + ' 達成 - ' + st.percent + '%';
+        if (elProgTxt) elProgTxt.textContent = st.completed + '/' + st.total + ' 達成（' + st.percent + '%）';
         if (elProgBar) elProgBar.style.width = st.percent + '%';
       }
 
@@ -1490,7 +1490,7 @@ import{_ as e,a as t,c as n,d as r,f as i,g as a,h as o,i as s,l as c,m as l,n a
             renderEditorDetail();
             showToast('ok', '「' + (mySheet.authorName || f.name) + '」を読み込みました。');
           } catch(err) {
-            showToast('err', 'JSONファイルの形式が正しくありません。');
+            showToast('err', '提出用ファイルの形式が正しくありません。');
           }
         };
         reader.readAsText(f);
@@ -1570,7 +1570,7 @@ import{_ as e,a as t,c as n,d as r,f as i,g as a,h as o,i as s,l as c,m as l,n a
         boardMode = 'local';
         switchBoardMode('local');
         switchTab('board');
-        showToast('ok', '「' + snap.authorName + '」をローカル一覧へ保存しました。');
+        showToast('ok', '「' + snap.authorName + '」をこの端末の一覧へ保存しました。');
       });
 
       function renderBoard() {
@@ -1606,11 +1606,11 @@ import{_ as e,a as t,c as n,d as r,f as i,g as a,h as o,i as s,l as c,m as l,n a
         if (filtered.length === 0) {
           var emptyMsg = boardMode === 'cloud'
             ? (currentRoster.length === 0
-                ? 'クラウド一覧にデータがありません。上の枠に「部内共通パスコード」を入力し、「同期を更新」を押してください。'
-                : '絞り込み条件に一致するクラウドシートがありません。')
+                ? '共有保存一覧にデータがありません。上の枠に「部内共通パスコード」を入力し、「同期を更新」を押してください。'
+                : '絞り込み条件に一致する共有保存シートがありません。')
             : (currentRoster.length === 0
-                ? 'ローカル一覧にシートがありません。「JSONファイルをインポート」または作成画面の「ローカル一覧へ保存」から追加してください。'
-                : '絞り込み条件に一致するローカルシートがありません。');
+                ? 'この端末の一覧にシートがありません。「提出用ファイルを取り込む」または作成画面の「この端末の一覧へ保存」から追加してください。'
+                : '絞り込み条件に一致するこの端末のシートがありません。');
           boardCardsEl.innerHTML = '<div class="subcard" style="grid-column:1/-1;text-align:center;">' + emptyMsg + '</div>';
           return;
         }
@@ -1629,7 +1629,7 @@ import{_ as e,a as t,c as n,d as r,f as i,g as a,h as o,i as s,l as c,m as l,n a
             }
           }
 
-          var badgeSuffix = boardMode === 'cloud' ? ' · <span style="color:#059669;">クラウド</span>' : (sheet.isSample ? ' · サンプル' : ' · ローカル');
+          var badgeSuffix = boardMode === 'cloud' ? ' · <span style="color:#059669;">共有保存</span>' : (sheet.isSample ? ' · サンプル' : ' · この端末');
           card.innerHTML = ''
             + '<div>'
             + '  <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:8px;">'
@@ -1650,7 +1650,7 @@ import{_ as e,a as t,c as n,d as r,f as i,g as a,h as o,i as s,l as c,m as l,n a
             + '</div>'
             + '<div>'
             + '  <div style="display:flex;justify-content:space-between;font-size:12px;font-weight:700;">'
-            + '    <span class="mono" style="color:#059669;">' + st.completed + '/' + st.total + ' 達成 - ' + st.percent + '%</span>'
+            + '    <span class="mono" style="color:#059669;">' + st.completed + '/' + st.total + ' 達成（' + st.percent + '%）</span>'
             + '    <span style="color:#0891b2;">詳細・印刷</span>'
             + '  </div>'
             + '  <div class="m-bar-bg"><div class="m-bar-fill" style="width:' + st.percent + '%;"></div></div>'
@@ -1694,8 +1694,8 @@ import{_ as e,a as t,c as n,d as r,f as i,g as a,h as o,i as s,l as c,m as l,n a
             if (doneCount === arr.length) {
               saveLocalRoster();
               renderBoard();
-              if (loaded > 0) showToast('ok', loaded + '名分のJSONファイルをローカル一覧に読み込みました。');
-              else showToast('err', '読み込める目標データ（JSON）が見つかりませんでした。');
+              if (loaded > 0) showToast('ok', loaded + '名分の提出用ファイルを、この端末の一覧に読み込みました。');
+              else showToast('err', '読み込める提出用ファイルが見つかりませんでした。');
             }
           };
           r.readAsText(file);
@@ -1783,10 +1783,10 @@ import{_ as e,a as t,c as n,d as r,f as i,g as a,h as o,i as s,l as c,m as l,n a
           + '</div>'
           + '<div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:10px;padding:12px;margin-top:14px;">'
           + '  <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">'
-          + '    <strong class="mono" style="color:#059669;">現在の達成率：' + st.completed + '/' + st.total + ' 達成 - ' + st.percent + '%</strong>'
+          + '    <strong class="mono" style="color:#059669;">現在の達成率：' + st.completed + '/' + st.total + ' 達成（' + st.percent + '%）</strong>'
           + '    <div style="display:flex;gap:8px;flex-wrap:wrap;">'
           + '      <button type="button" class="btn-primary" id="modal-print-btn">このシートを掲示用に印刷（PDF保存）</button>'
-          + '      <button type="button" class="btn-secondary" id="modal-json-btn">JSON保存</button>'
+          + '      <button type="button" class="btn-secondary" id="modal-json-btn">提出用ファイルに保存</button>'
           + '      <button type="button" class="btn-secondary" id="modal-load-btn">編集画面に読み込む</button>'
           + '    </div>'
           + '  </div>'
@@ -1871,7 +1871,7 @@ import{_ as e,a as t,c as n,d as r,f as i,g as a,h as o,i as s,l as c,m as l,n a
           + urlSection
           + '<h4 style="margin:0 0 8px;">複数校分離の導入手順（' + GAS_SETUP_STEPS.length + 'ステップ）</h4>' + stepsHtml
           + '<div style="display:flex;justify-content:space-between;align-items:center;margin:14px 0 6px;flex-wrap:wrap;gap:8px;">'
-          + '  <h4 style="margin:0;">GAS用ソースコード（コード.gs）</h4>'
+          + '  <h4 style="margin:0;">設定用コード（コード.gs）</h4>'
           + '  <div style="display:flex;gap:8px;">'
           + '    <button type="button" class="btn-dark" id="btn-copy-gas-gs">コードをコピー</button>'
           + '    <button type="button" class="btn-secondary" id="btn-dl-gas-gs">コード.gs 保存</button>'
@@ -1893,7 +1893,7 @@ import{_ as e,a as t,c as n,d as r,f as i,g as a,h as o,i as s,l as c,m as l,n a
             } catch(e) {}
             syncCloudStatusUi();
             gasModalEl.classList.remove('open');
-            showToast('ok', val ? 'GASウェブアプリURLを保存しました。' : 'GAS URL設定をクリアしました。');
+            showToast('ok', val ? 'GASウェブアプリURLを保存しました。' : '共有保存の設定を解除しました。');
           });
         }
         document.getElementById('btn-copy-gas-gs').addEventListener('click', function() {
